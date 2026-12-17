@@ -2,7 +2,18 @@ import {vehicles,locations} from './data.mjs'
 export function render(en){
  const t=(it,eng)=>en?eng:it
  const icon=name=>`<i data-lucide="${name}" aria-hidden="true"></i>`
- const logo='<img class="logo" width="100" height="100" src="logo.webp" alt="New One Limousine">'
+ // The three windows use the original square artwork in a 380-unit coordinate system.
+ const logo=`<svg class="wordmark" role="img" aria-label="New One Limousine" viewBox="0 0 202 68">
+ <defs>
+ <filter id="brand-ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+ <feColorMatrix type="matrix" values="-1.6 1.6 0 0 1 -2.9 2.9 0 0 1 -2.1 2.1 0 0 1 0 -1.4 0 1.32 0"/>
+ </filter>
+ <image id="art" href="logo.webp" width="380" height="380" filter="url(#brand-ink)"/>
+ </defs>
+ <svg x="0" y="1" width="70" height="66" viewBox="72 75.5 236 220" overflow="hidden"><use href="#art"/></svg>
+ <svg x="81" y="5" width="120" height="44" viewBox="105 12 170 63" overflow="hidden"><use href="#art"/></svg>
+ <svg x="81" y="53" width="120" height="11" viewBox="75 314 230 20" overflow="hidden"><use href="#art"/></svg>
+ </svg>`
  const quote=t('Richiedi preventivo','Request a quote')
  const mode=[t('Con conducente','With driver'),t('Senza conducente','Self-drive')]
  const whatsapp='https://wa.me/message/GRNTBMOPFRPTD1?src=qr'
@@ -19,7 +30,6 @@ export function render(en){
 <link rel="preload" href="milano.webp" as="image"><link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
 <body>
-<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs><filter id="inverse" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="-1.9 1.9 0 0 1 -3.1 3.1 0 0 1 -2.35 2.35 0 0 1 0 -1.32 0 0 1.32"/></filter></defs></svg>
 <header><div class="wrap head">
 <a class="brand" href="#home">${logo}</a>
 <nav id="nav">${nav.map(([id,n])=>`<a href="#${id}">${n}</a>`).join('')}<a class="smallOnly" href="#contatti">${call}</a></nav>
@@ -58,7 +68,7 @@ export function render(en){
 <figure><div id="globe" aria-hidden="true"></div><figcaption aria-live="polite">Milano &nbsp; – &nbsp; ${locations[1][+en]}</figcaption></figure>
 </div></section>
 <section class="wrap space story" id="azienda">
-${logo}<div><div class="kicker">${t('Chi siamo','About us')}</div><h2>${t('In viaggio dal 1993.','On the road since 1993.')}</h2>
+<img src="autista.webp" width="1402" height="1122" loading="lazy" alt="${t('Autista in completo nero e cravatta prugna accanto a una berlina a Milano','Chauffeur in a black suit and plum tie beside a sedan in Milan')}"><div><div class="kicker">${t('Chi siamo','About us')}</div><h2>${t('In viaggio dal 1993.','On the road since 1993.')}</h2>
 <p>${t('La storia di New One Limousine comincia ad Arsago Seprio, a pochi chilometri da Malpensa. Dal 1993 Antonio Deriu e il suo team accompagnano chi viaggia per lavoro, per una vacanza o per un’occasione speciale.','New One Limousine began in Arsago Seprio, just a few kilometres from Malpensa. Since 1993, Antonio Deriu and his team have looked after travellers on business trips, holidays and special occasions.')}</p>
 <p>${t('Per organizzare il viaggio parli direttamente con noi. Partiamo dal tuo itinerario, dagli orari e dai bagagli per trovare il mezzo più adatto.','Plan your journey directly with us. We match the vehicle to your itinerary, schedule and luggage.')}</p></div></section>
 </main>

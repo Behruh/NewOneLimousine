@@ -17,8 +17,8 @@ header{position:fixed;inset:0 0 auto;z-index:5;color:white;transition:background
 .head,.sectionHead,.galleryFooter,.legal{justify-content:space-between}
 .head{height:clamp(104px,13svh,136px);transition:height .25s;position:relative}
 .head:after{content:'';position:absolute;inset:auto 0 0;height:1px;background:#ffffff30}
-.brand{height:88%;aspect-ratio:1;margin-left:-1%}
-.brand img{width:100%;height:100%;filter:url(#inverse);object-fit:contain}
+.brand{display:flex;align-items:center;width:clamp(162px,15vw,204px);height:100%;flex:none}
+.brand .wordmark{display:block;width:100%;height:auto;max-height:76%}
 .scrolled,header.open{background:rgba(9,13,20,.96);backdrop-filter:blur(16px)}
 .scrolled .head{height:78px}
 .scrolled .head:after{opacity:0}
@@ -98,8 +98,8 @@ figure{text-align:center}
 #globe{width:100%;aspect-ratio:1.25;max-width:690px;margin:auto;touch-action:pan-y;cursor:grab;background:radial-gradient(ellipse closest-side,#293346,transparent)}
 #globe canvas{display:block;width:100%;height:100%}
 figcaption{letter-spacing:.1em;margin-top:14px}
-.story{grid-template-columns:40% 1fr;align-items:center}
-.story img{width:min(75%,340px);height:auto;justify-self:center}
+.story{grid-template-columns:42% 1fr;align-items:center;gap:6%}
+.story img{width:100%;height:auto;border-radius:5px;object-fit:cover;object-position:40% center}
 .story p{max-width:62ch;color:#494c53}
 .foot{grid-template-columns:1.5fr 1fr auto;padding:86px 0;align-items:center;gap:40px}
 footer h2{font-size:clamp(2.4rem,3.6vw,4rem);margin-bottom:26px}
@@ -147,7 +147,7 @@ nav{position:absolute;inset:100% calc(-1*var(--pad)) auto;background:#090d14;dis
 #home:after{background:linear-gradient(90deg,#080b12ba,transparent 72%)}
 .fleet{grid-template-columns:1fr 1fr}
 .route{grid-template-columns:1fr}.route p{max-width:65ch}
-.story{grid-template-columns:30% 1fr}.story img{width:100%}
+.story{grid-template-columns:40% 1fr}.story img{height:100%;min-height:320px}
 .services article div{padding:24px}
 }
 @media(max-width:720px){
@@ -172,7 +172,7 @@ h1{font-size:clamp(3.9rem,min(18.5vw,9.7svh),5.5rem);margin:15px 0 14px;line-hei
 .sectionHead{display:block}.tabs{margin-top:26px;width:fit-content}
 .tabs button{font-size:.875rem;padding:13px 15px}
 #cities button{min-width:0;padding:12px 19px}
-.story img{width:155px}.story{gap:28px}
+.story img{height:auto;min-height:0}.brand{width:clamp(133px,42vw,172px)}.story{gap:28px}
 .foot{padding:54px 0;gap:30px}.legal{font-size:.77rem;gap:15px}
 #request{padding:28px 20px}dialog h3{font-size:1.9rem}
 form{grid-template-columns:minmax(0,1fr);gap:10px}
