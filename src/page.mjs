@@ -5,10 +5,7 @@ export function render(en){
  // The three windows use the original square artwork in a 380-unit coordinate system.
  const logo=`<svg class="wordmark" role="img" aria-label="New One Limousine" viewBox="0 0 202 68">
  <defs>
- <filter id="brand-ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
- <feColorMatrix type="matrix" values="-1.6 1.6 0 0 1 -2.9 2.9 0 0 1 -2.1 2.1 0 0 1 0 -1.4 0 1.32 0"/>
- </filter>
- <image id="art" href="logo.webp" width="380" height="380" filter="url(#brand-ink)"/>
+ <image id="art" href="logo.webp" width="380" height="380"/>
  </defs>
  <svg x="0" y="1" width="70" height="66" viewBox="72 75.5 236 220" overflow="hidden"><use href="#art"/></svg>
  <svg x="81" y="5" width="120" height="44" viewBox="105 12 170 63" overflow="hidden"><use href="#art"/></svg>
@@ -26,7 +23,7 @@ export function render(en){
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>New One Limousine | ${t('NCC e noleggio auto a Milano','Chauffeur & car rental in Milan')}</title>
 <meta name="description" content="${t('Dal 1993, noleggio auto con e senza conducente a Milano e Malpensa. Scopri i veicoli e chiedi un preventivo per il tuo viaggio.','Chauffeur and self-drive rentals in Milan and Malpensa since 1993. Explore the fleet and request your quote.')}">
-<link rel="icon" href="logo.webp"><meta name="theme-color" content="#090e16">
+<link rel="icon" href="logo.webp"><meta name="theme-color" content="#ffffff">
 <link rel="preload" href="milano.webp" as="image"><link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
 <body>
@@ -34,7 +31,7 @@ export function render(en){
 <a class="brand" href="#home">${logo}</a>
 <nav id="nav">${nav.map(([id,n])=>`<a href="#${id}">${n}</a>`).join('')}<a class="smallOnly" href="#contatti">${call}</a></nav>
 <div class="end"><details><summary>${icon('globe')}${en?'EN':'IT'}${icon('chevron-down')}</summary><div><a href="./" lang="it">Italiano</a><a href="en.html" lang="en">English</a></div></details>
-<a class="btn outline" href="#contatti">${icon('phone')}${call}</a><button id="menu" class="smallOnly" aria-controls="nav" aria-expanded="false" aria-label="Menu">${icon('menu')}</button></div>
+<a class="btn primary" href="#contatti">${icon('phone')}${call}</a><button id="menu" class="smallOnly" aria-controls="nav" aria-expanded="false" aria-label="Menu">${icon('menu')}</button></div>
 </div></header>
 <main>
 <section id="home">
