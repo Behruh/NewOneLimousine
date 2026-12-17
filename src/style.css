@@ -1,6 +1,6 @@
 @font-face{font-family:Manrope;src:url(fonts/sans.woff2);font-weight:200 800;font-display:swap}
 @font-face{font-family:Cormorant;src:url(fonts/serif.woff2);font-weight:500;font-display:swap}
-:root{--ink:#0b0f17;--wine:#873e62;--serif:Cormorant,Georgia,serif;--pad:6.5vw;--edge:#dbdce0;color:var(--ink);font:100% Manrope,Arial,sans-serif;scroll-behavior:smooth;scroll-padding-top:76px}
+:root{--ink:#0b0f17;--wine:#b34354;--serif:Cormorant,Georgia,serif;--pad:6.5vw;--edge:#dbdce0;color:var(--ink);font:100% Manrope,Arial,sans-serif;scroll-behavior:smooth;scroll-padding-top:76px}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure{margin:0}
 a,button,summary{color:inherit;text-decoration:none;cursor:pointer}
@@ -35,7 +35,7 @@ details a:hover{background:#f4eff2}
 .head .btn{min-height:45px;padding:0 22px;font-size:.9rem}
 .head .btn svg{width:17px}
 .primary{background:var(--wine);color:white}
-.primary:hover{background:#9e4b74}
+.primary:hover{background:#963649}
 .outline,.controls button,#cities button{border:1px solid #ffffff85;color:white;background:#10121c20}
 .outline:hover,.controls button:hover,#cities button:hover,#cities button[aria-pressed=true]{background:white;color:var(--ink);border-color:white}
 #home{isolation:isolate;overflow:hidden;position:relative;background:#070b12;color:white}
@@ -104,7 +104,7 @@ footer h2{font-size:clamp(2.4rem,3.6vw,4rem);margin-bottom:26px}
 .links a:hover,.legal a:hover{text-decoration:underline}
 .address{color:#d0d2d7;line-height:1.85}
 .footer-credit,.footer-credit a{display:inline-flex;align-items:center;gap:.35em}
-.footer-credit .heart{color:#df8db7}
+.footer-credit .heart{color:#e37d8a}
 .footer-credit a{font-weight:600;gap:.4em}
 .footer-credit img{object-fit:contain}
 .legal{flex-wrap:wrap;gap:16px;border-top:1px solid #ffffff29;color:#cbccd2;padding:26px 0;font-size:.85rem}
