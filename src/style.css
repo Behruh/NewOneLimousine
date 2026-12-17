@@ -103,7 +103,11 @@ footer h2{font-size:clamp(2.4rem,3.6vw,4rem);margin-bottom:26px}
 .links a{gap:14px;padding:8px 0}
 .links a:hover,.legal a:hover{text-decoration:underline}
 .address{color:#d0d2d7;line-height:1.85}
-.legal{border-top:1px solid #ffffff29;color:#cbccd2;padding:26px 0;font-size:.85rem}
+.footer-credit,.footer-credit a{display:inline-flex;align-items:center;gap:.35em}
+.footer-credit .heart{color:#df8db7}
+.footer-credit a{font-weight:600;gap:.4em}
+.footer-credit img{object-fit:contain}
+.legal{flex-wrap:wrap;gap:16px;border-top:1px solid #ffffff29;color:#cbccd2;padding:26px 0;font-size:.85rem}
 body:has(dialog[open]){overflow:hidden}
 dialog{border:none;padding:0;max-height:92svh;width:min(92%,700px);max-width:unset;color:var(--ink);border-radius:14px}
 dialog::backdrop{background:#060a12bf;backdrop-filter:blur(6px)}
@@ -171,7 +175,7 @@ h1{font-size:clamp(3.9rem,min(18.5vw,9.7svh),5.5rem);margin:15px 0 14px;line-hei
 .tabs button{font-size:.875rem;padding:13px 15px}
 #cities button{min-width:0;padding:12px 19px}
 .story img{height:auto;min-height:0}.brand{width:clamp(133px,42vw,172px)}.story{gap:28px}
-.foot{padding:54px 0;gap:30px}.legal{font-size:.77rem;gap:15px}
+.foot{padding:54px 0;gap:30px}.legal{font-size:.77rem;gap:15px;justify-content:center}.footer-credit{width:100%;justify-content:center}
 #request{padding:28px 20px}dialog h3{font-size:1.9rem}
 form{grid-template-columns:minmax(0,1fr);gap:10px}
 form .btn{width:100%}

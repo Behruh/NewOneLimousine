@@ -73,7 +73,10 @@ export function render(en){
 <div><div class="eyebrow">${call}</div><h2>${t('Dove ti portiamo?','Where to?')}</h2><button class="btn primary" data-quote>${quote}</button></div>
 <div class="links"><a href="tel:+393287373389">${icon('phone')}+39 328 737 3389</a><a href="tel:+393518344649">${icon('phone')}+39 351 834 4649</a><a href="mailto:info@newonelimousine.com">${icon('mail')}info@newonelimousine.com</a><a href="${whatsapp}" target="_blank" rel="noopener">${wa}WhatsApp</a></div>
 <div class="address">New One Limousine S.r.l.<br>Via Pascoli 4<br>21010 Arsago Seprio (VA)<br>P.IVA / C.F. 04065550123<br>SDI WY7PJ6K</div></div>
-<div class="legal">© New One Limousine S.r.l. <a href="https://www.newonelimousine.com/privacy-policy/">Privacy Policy</a></div></div></footer>
+<div class="legal">© New One Limousine S.r.l. <a href="https://www.newonelimousine.com/privacy-policy/">Privacy Policy</a>
+<p class="footer-credit">Made with <span class="heart" aria-hidden="true">♥</span> by
+<a href="https://essedi.studio" target="_blank" rel="noopener noreferrer"><img src="essedi-logo.png" alt="" width="15" height="15">Essedi Studio</a></p>
+</div></div></footer>
 <dialog id="gallery" aria-labelledby="carTitle">${close}<div class="photo"><img alt="">${controls('photo')}</div><div class="galleryFooter"><h3 id="carTitle"></h3><button data-quote class="btn primary">${quote}</button></div></dialog>
 <dialog id="request" aria-labelledby="quoteTitle">${close}
 <h3 id="quoteTitle">${quote}</h3><form>
